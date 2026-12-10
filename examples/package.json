@@ -1,0 +1,12 @@
+{
+  "name": "orbius-examples",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "coins": "node read-coins.mjs",
+    "quote": "node quote-launch.mjs"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  }
+}
