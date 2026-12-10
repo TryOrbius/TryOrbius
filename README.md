@@ -15,7 +15,8 @@
   <a href="https://orbius.pw/launch">Launch a coin</a> &nbsp;·&nbsp;
   <a href="https://orbius.pw/docs">Docs</a> &nbsp;·&nbsp;
   <a href="https://x.com/TryOrbius">X</a> &nbsp;·&nbsp;
-  <a href="https://t.me/orbius_ai">Telegram bot</a>
+  <a href="https://t.me/orbius_ai">Telegram bot</a> &nbsp;·&nbsp;
+  <a href="https://ponsfamily.com/launchpad/0x59d9e2fd659f9ec34abc12e703a936cc1f99dcd0">Buy $ORBIUS</a>
 </p>
 
 <p align="center">
@@ -93,7 +94,14 @@ Orbius was deployed on 2026-12-10 at 05:34 UTC in block 134478630. Its source is
 
 ## $ORBIUS
 
-$ORBIUS is the Orbius token. **Its contract address drops soon.** Trust only the address posted on [orbius.pw](https://orbius.pw) and by [@TryOrbius](https://x.com/TryOrbius).
+$ORBIUS is the Orbius token, launched on Pons on Robinhood Chain.
+
+| | |
+|---|---|
+| **$ORBIUS contract address** | [`0x59d9e2fd659f9ec34abc12e703a936cc1f99dcd0`](https://robinhoodchain.blockscout.com/address/0x59d9e2fd659f9ec34abc12e703a936cc1f99dcd0) |
+| Buy on Pons | https://ponsfamily.com/launchpad/0x59d9e2fd659f9ec34abc12e703a936cc1f99dcd0 |
+
+Trust only this address, the one on [orbius.pw](https://orbius.pw) and the one posted by [@TryOrbius](https://x.com/TryOrbius).
 
 ## What is in this repository
 
@@ -168,6 +176,8 @@ Nothing here is investment advice.
 | X | https://x.com/TryOrbius |
 | Telegram bot | https://t.me/orbius_ai |
 | GitHub | https://github.com/TryOrbius |
+| $ORBIUS contract address | 0x59d9e2fd659f9ec34abc12e703a936cc1f99dcd0 |
+| Buy $ORBIUS | https://ponsfamily.com/launchpad/0x59d9e2fd659f9ec34abc12e703a936cc1f99dcd0 |
 | Orbius contract | https://robinhoodchain.blockscout.com/address/0x7242Ba4fECf99a168b17e2033cdE1378E8932E8D |
 | Pons | https://ponsfamily.com |
 | Lighter | https://lighter.xyz |
