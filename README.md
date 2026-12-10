@@ -5,6 +5,10 @@
 <h1 align="center">Orbius</h1>
 
 <p align="center">
+  <b>$ORBIUS CA:</b> <code>0x59d9e2fd659f9ec34abc12e703a936cc1f99dcd0</code> &nbsp;·&nbsp; <a href="https://ponsfamily.com/launchpad/0x59d9e2fd659f9ec34abc12e703a936cc1f99dcd0"><b>Buy on Pons</b></a>
+</p>
+
+<p align="center">
   <b>The perp launchpad for Robinhood Chain.</b><br>
   Launch a coin on Pons and pick a perp. Every fee it earns goes into a 3x position on Robinhood Lighter.
 </p>
@@ -94,7 +98,7 @@ Orbius was deployed on 2026-12-10 at 05:34 UTC in block 134478630. Its source is
 
 ## $ORBIUS
 
-$ORBIUS is the Orbius token, launched on Pons on Robinhood Chain.
+$ORBIUS is the house coin, live on Pons. It launched directly on Pons, not through the Orbius contract, so its fees do not feed a perp.
 
 | | |
 |---|---|
